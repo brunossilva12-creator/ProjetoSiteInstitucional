@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartões de funcionalidades</title>
+    <link rel="stylesheet" href="./Styles/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1 class="cabecalho-titulo">Meu <strong class="texto-destaque">projeto</strong></h1>
+        <nav class="cabecalho-menu">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="54" height="44" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="menu"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </span>
+            <ul class="cabecalho-menu-lista">
+                <a href="index.html" class="cabecalho-lista-links">Início</a>
+                <a href="sobre.html" class="cabecalho-lista-links">Sobre</a>
+                <a href="funcionalidades.html" class="cabecalho-lista-links">Funcionalidades</a>
+                <a href="galeria.html" class="cabecalho-lista-links">Galeria</a>
+                <a href="contato.html" class="cabecalho-lista-links">Contato</a>
+            </ul>
+        </nav>
+    </header>
+    <main class="biblioteca">
+        <h1>Funcionalidades</h1>
+        <p>Passe o mouse sobre um card ou selecione com tab</p>
+        <div class="container">
+            <article class="card" tabindex="0" aria-labelledby="viagem">
+                <div class="card_interno">
+                    <div class="card_face card_frente card_frente--viagem">
+                        <h2 id="viagem">Viagens</h2>
+                        <img src="assets/img/fotoViagem.avif" alt="viagem" class="card-imagem">
+                    </div>
+                    <div class="card_face card_verso">
+                        <h1 class="card-titulo">Lugares para viajar</h1>
+                        <p>Explore o mundo e conheça alguns lugares para uma potêncial viagem.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="card" tabindex="0" aria-labelledby="cidade">
+                <div class="card_interno">
+                    <div class="card_face card_frente card_frente--cidade">
+                        <h2 id="cidade">Cidades</h2>
+                        <img src="assets/img/fotoCidade.jpg" alt="Cidades" class="card-imagem">
+                    </div>
+                    <div class="card_face card_verso">
+                        <h1 class="card-titulo">Cidades e cenários urbanos</h1>
+                        <p>Compartilhando e mostrando um pouco sobre e algumas cidades referentes.</p>
+                    </div>
+                </div>
+            </article>
+                        <article class="card" tabindex="0" aria-labelledby="tecnologia">
+                <div class="card_interno">
+                    <div class="card_face card_frente card_frente--tecnologia">
+                        <h2 id="tecnologia">Tecnologia</h2>
+                        <img src="assets/img/fotoTecnologia.jpg" alt="Tecnologia" class="card-imagem">
+                    </div>
+                    <div class="card_face card_verso">                       
+                        <h1 class="card-titulo">Tecnologia urbana</h1>
+                        <p>Descubra lugares onde a tecnologia tem mais influência.</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="rodape">
+        <p>Desenvolvido por Bruno de Sousa da Silva</p>
+    </footer>
+    <script src="Scripts/script.js"></script>
+</body>
+</html>

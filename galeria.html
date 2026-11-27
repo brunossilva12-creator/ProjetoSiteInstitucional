@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens</title>
+    <link rel="stylesheet" href="./Styles/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1 class="cabecalho-titulo">Meu <strong class="texto-destaque">projeto</strong></h1>
+        <nav class="cabecalho-menu">
+            <span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="54" height="44" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="menu"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </span>
+            <ul class="cabecalho-menu-lista">
+                <a href="index.html" class="cabecalho-lista-links">Início</a>
+                <a href="sobre.html" class="cabecalho-lista-links">Sobre</a>
+                <a href="funcionalidades.html" class="cabecalho-lista-links">Funcionalidades</a>
+                <a href="galeria.html" class="cabecalho-lista-links">Galeria</a>
+                <a href="contato.html" class="cabecalho-lista-links">Contato</a>
+            </ul>
+        </nav>
+    </header>
+     <nav class="filtros">
+        <button
+        class="filtro ativo"
+        data-filtro="todas"
+        >
+            Todas!
+        </button>
+        <button
+        class="filtro"
+        data-filtro="asia"
+        >
+            Ásia
+        </button>
+        <button
+        class="filtro"
+        data-filtro="oceania"
+        >
+            Oceania
+        </button>
+        <button
+        class="filtro"
+        data-filtro="america"
+        >
+            América
+        </button>
+     </nav>
+
+     <p id="totalImagens" class="total"></p>
+
+     <!-- Galeria -->
+
+     <main class="galeria">
+        <img 
+            src="./assets/img/foto1.jpg" 
+            alt="Melbourne" 
+            class="miniatura destaque" 
+            data-categoria="oceania" 
+            data-titulo="Melbourne, Cidade na Australia"
+        >
+        <img
+            src="./assets/img/foto2.jpg" 
+            alt="Sydney" 
+            class="miniatura horizontal" 
+            data-categoria="oceania"
+            data-titulo="Sydney, Cidade na Australia"
+        >
+        <img 
+            src="./assets/img/foto3.jpg"  
+            alt="Auckland" 
+            class="miniatura" 
+            data-categoria="oceania"
+            data-titulo="Auckland, Cidade na Nova Zelândia"
+        >
+        <img 
+            src="./assets/img/foto4.webp" 
+            alt="" 
+            class="miniatura vertical" 
+            data-categoria="america"
+            data-titulo="Joinville, cidade no Brasil"
+       >
+        <img
+             src="./assets/img/foto5.jpg"
+             alt="Chicago" 
+             class="miniatura" 
+             data-categoria="america"
+             data-titulo="Chicago, Cidade nos EUA"
+        >
+        <img 
+            src="./assets/img/foto6.jpg" 
+            alt="Tóquio" 
+            class="miniatura horizontal" 
+            data-categoria="asia"
+            data-titulo="Tóquio, cidade no Japão"
+        >
+        <img 
+            src="./assets/img/foto7.jpg" 
+            alt="Winnipeg" 
+            class="miniatura" 
+            data-categoria="america"
+            data-titulo="Winnipeg, cidade no Canadá"
+        >
+        <img 
+            src="./assets/img/foto8.webp" 
+            alt="Taipei" 
+            class="miniatura" 
+            data-categoria="asia"
+            data-titulo="Taipei, cidade em Taiwan"
+        >
+        <img 
+            src="./assets/img/foto9.jpg" 
+            alt="Kuala Lumpur" 
+            class="miniatura horizontal" 
+            data-categoria="asia"
+            data-titulo="Kuala Lumpur, cidade na Malásia"
+        >
+     </main>
+     <p id="totalImagens" class="total"></p> 
+    </main>
+     <div
+      id="modal"
+      class="modal"
+     >
+      
+        
+        <div class="modal-conteudo">
+            <img src="" alt="Imagem Ampliada" id="imagemModal">
+           
+        </div>    
+        <section class="informacoes" id="informacoes">
+                <div class="legenda">
+                    <span id="contador"></span>
+                    <span id="nomeImagem"></span>
+                </div>
+                <div class="informacoes-conteudo">
+                    <span id="titulo"></span>
+                </div>
+                <button id="fechar" class="fechar">&times;</button>
+        <button id="anterior" class="navegacao anterior"><p class="texto">anterior</p><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg><path d="m9 18 6-6-6-6"/></svg></button>
+                <button id="proximo" class="navegacao proximo"><p class="texto">Próxima</p> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+        </section>
+        
+    </div>
+    <footer class="rodape">
+        <p>Desenvolvido por Bruno de Sousa da Silva</p>
+    </footer>
+     <script src="Scripts/script.js"></script>
+</body>
+</html>
